@@ -1,0 +1,1 @@
+In this part, the main components and their advantages for this project are presented.
