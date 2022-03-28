@@ -18,5 +18,10 @@ To use noodle, you should probably first try using it, because we originally des
 But if you need help, or really want to learn all functions of the noodle frontend, we indeed created a manual for all of the main functions.
 To get to the explanation for each function, just click on the desired entry in the upcoming directory. Because not all functions are possible to use for everybody, the letters behind each entry correspond to the needed privileges. *s* stands for student, *t* for teacher and *a* for admin.  
 
-# Main functions:
-- 
+# Navigationbar(from left to right):
+- Home
+- Module
+- Nutzer
+- Kurse
+- Passwort ändern
+- Logout
