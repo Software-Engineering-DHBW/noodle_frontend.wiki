@@ -19,15 +19,24 @@ To use noodle, you should probably first try using it, because we originally des
 But if you need help, or really want to learn all functions of the noodle frontend, we indeed created a manual for all of the main functions in the following section. Because not all functions are possible to use for everybody, the letters behind each entry correspond to the needed privileges. *s* stands for student, *t* for teacher and *a* for admin. If there are multiple letters, users with different different privileges can use the section, but the functions may differentiate.  
 
 # Navigationbar(from left to right):
-- Home(s/t/a)
-- Module(s/t/a)
+- Home*(s/t/a)*
+- Module*(s/t/a)*
 - Kalender
-- Nutzer(a)
-- Kurse(a)
-- Passwort ändern(s/t/a)
-- Logout(s/t/a)
+- Nutzer*(a)*
+- Kurse*(a)*
+- Passwort ändern*(s/t/a)*
+- Logout*(s/t/a)*
 
 ## Module(s/t/a)
+In the section **Module** you can find a list of all modules, as well as their description and the materials, that were uploaded to the module.
+
+**creating a new module *(a)***
+To create a new module you can simply press the button "NEUES MODUL ERSTELLEN" and the following window pops up:
+*Bild
+To be able to create the module, the title of the course must be provided in the input field "Titel" and a course as well as teacher must be chosen. Optionally a description of the module can be provided as well, before the modul can get created by clicking the button "ERSTELLEN"  
+
+**deleting a module *(a)***
+To delete a module you can simply click on the trashcan icon behind the desired entry.
 
 ## Nutzer (a)
 
@@ -35,11 +44,11 @@ In the section **Nutzer** you can find a list of all current users, as well as t
   
 **creating a new user *(a)***  
   
-To create a new user you can simply press the button "Neuen Nutzer erstellen" and following window pops up:
+To create a new user you can simply press the button "NEUEN NUTZER ERSTELLEN" and following window pops up:
 *Bild*
 To be able to create a new student, you need to fill in all 7 input fields with the corresponding information and if you want to create a teacher you only need to fill in 6 input fields.:
 - Nutzername: The username of the user with which he can login
-- Passwort: The password of the user with which he can logn
+- Passwort: The password of the user with which he can login
 - Martikelnummer: The individual ID for each student, that is handed out by the school or the university. It must be filled if it is student and it must not be filled for a teacher. 
 - Rolle: You can ether chose the role *student* or the role *teacher*, corresponding to the privileges the user should get.
 - Vollständiger Name: The complete Name of the student
@@ -63,7 +72,7 @@ In the section "Kurse" you can find a list of all courses. You can ether create 
 
 **creating a course *(a)***  
 
-To create a course you can click on the button "Neuen Kurs erstellen" and the following window pops up:
+To create a course you can click on the button "NEUEN KURS ERSTELLEN" and the following window pops up:
 *Bild
 
 To be able to create the desired course you need to insert the name of the copurse in the input field "Name" and select all students, that participate in the course, in the next input field.
