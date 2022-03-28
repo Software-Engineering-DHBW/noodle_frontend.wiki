@@ -6,6 +6,7 @@ To use the Noodle Homepage you need to get the correct address of instance, that
 # 1. Login
 
 To login, you need to use the credentials you where given with your account and enter the **username** into the field *username* and the **password** into the field *password*.  
+*Bild*
 If you entered the wrong credentials or your account has not been created yet, you get a red warning saying that ether your password or your username is not correct. 
 
 *If you are just setting up your instance, you need to use the credentials, that you where provided with your personal license.
@@ -15,13 +16,66 @@ After you finished searching for a couple hours and are frustratingly calling ou
 
 To use noodle, you should probably first try using it, because we originally designed it, so that it is simple and intuitive to use. And maybe, just maybe, we are not creative enough to write a good instruction manual.  
   
-But if you need help, or really want to learn all functions of the noodle frontend, we indeed created a manual for all of the main functions.
-To get to the explanation for each function, just click on the desired entry in the upcoming directory. Because not all functions are possible to use for everybody, the letters behind each entry correspond to the needed privileges. *s* stands for student, *t* for teacher and *a* for admin.  
+But if you need help, or really want to learn all functions of the noodle frontend, we indeed created a manual for all of the main functions in the following section. Because not all functions are possible to use for everybody, the letters behind each entry correspond to the needed privileges. *s* stands for student, *t* for teacher and *a* for admin. If there are multiple letters, users with different different privileges can use the section, but the functions may differentiate.  
 
 # Navigationbar(from left to right):
-- Home
-- Module
-- Nutzer
-- Kurse
-- Passwort ändern
-- Logout
+- Home(s/t/a)
+- Module(s/t/a)
+- Kalender
+- Nutzer(a)
+- Kurse(a)
+- Passwort ändern(s/t/a)
+- Logout(s/t/a)
+
+## Module(s/t/a)
+
+## Nutzer (a)
+
+In the section **Nutzer** you can find a list of all current users, as well as their enlisted courses. You can ether create new users, delete users or change the password of the user.  
+  
+**creating a new user *(a)***  
+  
+To create a new user you can simply press the button "Neuen Nutzer erstellen" and following window pops up:
+*Bild*
+To be able to create a new student, you need to fill in all 7 input fields with the corresponding information and if you want to create a teacher you only need to fill in 6 input fields.:
+- Nutzername: The username of the user with which he can login
+- Passwort: The password of the user with which he can logn
+- Martikelnummer: The individual ID for each student, that is handed out by the school or the university. It must be filled if it is student and it must not be filled for a teacher. 
+- Rolle: You can ether chose the role *student* or the role *teacher*, corresponding to the privileges the user should get.
+- Vollständiger Name: The complete Name of the student
+- Adresse: The personal address for the user
+- E-Mail: The E-Mail address of the user
+
+After you created the user, it is ready to be used.
+
+
+**changing the password *(a)***
+
+To change a users password, you can simply click in the entry of the corresponding user on the same icon, that is already familiar from the topbar. In the popup window you can simply fill in the the new password and apply the changes by clicking on the button **Ändern** 
+
+**deleting a new user *(a)***  
+
+To delete the account you can simply click on the trashcan icon, that is behind the desired user entry.
+
+## Kurse(a)
+
+In the section "Kurse" you can find a list of all courses. You can ether create courses or delete them.
+
+**creating a course *(a)***  
+
+To create a course you can click on the button "Neuen Kurs erstellen" and the following window pops up:
+*Bild
+
+To be able to create the desired course you need to insert the name of the copurse in the input field "Name" and select all students, that participate in the course, in the next input field.
+
+**deleting a course *(a)***
+
+To delete a course you can simply press the trashcan icon behind the desired entry.
+
+## Passwort ändern(s/t/a)
+
+When clicking on the corresponding icon, a window pops up and you can change your personal password.
+
+## Logout(s/t/a)
+
+After you finished all your work, you can press the "LOGOUT" entry and get logged out.
