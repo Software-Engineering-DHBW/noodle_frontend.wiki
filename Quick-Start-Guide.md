@@ -21,15 +21,21 @@ But if you need help, or really want to learn all functions of the noodle fronte
 # Navigationbar(from left to right):
 - Home *(s/t/a)*
 - Module *(s/t/a)*
-- Kalender
+- Kalender *(s/t)*
+- Noten *(s/t)*
 - Nutzer *(a)*
 - Kurse *(a)*
 - Passwort ändern *(s/t/a)*
 - Logout *(s/t/a)*
 
-## Module(s/t/a)
-In the section **Module** you can find a list of all modules, as well as their description and the materials, that were uploaded to the module.
+## Home (s/t/a)
 
+In this section currently only the name of the user is displayed and no other information. But it is planned, that in the near future the most important information, for example the next to deadlines or the lectures of the day are been displayed here.
+
+## Module (s/t/a)
+In the section **Module** you can find a list of all modules, as well as their description and the materials, that were uploaded to the module.
+If you click on the entry of a module, you get to the module window and can see, which materials where uploaded to the module.
+If you have many modules you can use the filter bar to insert the first bits of its name and only those modules are displayed, that have these bits in its name.
 
 **creating a new module *(a)***
 To create a new module you can simply press the button "NEUES MODUL ERSTELLEN" and the following window pops up:
@@ -38,6 +44,22 @@ To be able to create the module, the title of the course must be provided in the
 
 **deleting a module *(a)***
 To delete a module you can simply click on the trashcan icon behind the desired entry.
+
+## Kalender (s,t)
+
+In the section **Kalender** the next appointments are displayed.  
+If the user has the role *student* the lectures that are part of his chosen modules are displayed.  
+If the user has the role *teacher* he can ether decide to see, the next appointments for the modules he teaches, as well as the calenders of all courses he teaches, so that he can plan his lectures so that, no appointments interfere with each other. 
+
+**creating a new apponitment *(t)***
+As a teacher, to create a new appointment for your lecture, you can simply press the button "NEUEN TERMIN ERSTELLEN" and get presented with this popup window:
+*Bild
+To be able to save the appointment, you need to first choose a module, to which this appointment belongs. You also need to add a date, as well as a starting and an ending time. Further you can additionally add a description, as well as a room, so that the students now where they need to go, to visit the lecture.
+
+## Noten (s)
+
+In the section **Noten** the user can see each grade and the number of etcs he got in his attended modules. At the top the average grade and the amount of his reached credits are displayed as well.  
+In the future the teacher should be able to add these grades, but currently this function is not yet implemented.
 
 ## Nutzer (a)
 
@@ -82,10 +104,10 @@ To be able to create the desired course you need to insert the name of the copur
 
 To delete a course you can simply press the trashcan icon behind the desired entry.
 
-## Passwort ändern(s/t/a)
+## Passwort ändern (s/t/a)
 
 When clicking on the corresponding icon, a window pops up and you can change your personal password.
 
-## Logout(s/t/a)
+## Logout (s/t/a)
 
 After you finished all your work, you can press the "LOGOUT" entry and get logged out.
